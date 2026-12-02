@@ -1,56 +1,90 @@
-RoyalX - Privacy Policy
+RoyalX Legends - Privacy Policy
+Effective date: 2 December 2026  |  Last updated: 2 December 2026
+Controller / Developer: TitanX0
+App: RoyalX Legends - package com.titanxo.arena
+Contact: contact.titanx0@gmail.com
+Public Privacy URL: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/privacy.md
+Account deletion page: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/delete-account.md
+1. About this policy
+This Privacy Policy explains what data the RoyalX Legends game app (package com.titanxo.arena, the "App") collects, why we collect it, how long we keep it, and how you can delete it. By creating an account and using the App, you acknowledge this Privacy Policy. If you do not agree, please do not create an account or use the App. This same version is shown inside the App (Profile > Privacy Policy) and at the public URL above.
 
-Effective date: 22 November 2026 | Last updated: 22 November 2026
+2. Data we collect
+Account data: Name, email address, and Firebase User ID (UID) obtained via Firebase Authentication (Google Sign-In).
 
-Controller: RoyalX / TitanX0. Contact: contact.titanx0@gmail.com
+Game data: Username, avatar, coins, spins, score, level, kingdom progress (gems, iron, marches), tournament registrations and results, friends list, invite / bonus codes, in-game chat messages, and app settings (language, sound, music, notifications).
 
-About this policy
-This Privacy Policy explains what data the RoyalX game app (package com.titanxo.arena, the App) collects, why, how long we keep it, and how you can delete it. By creating an account and using the App you acknowledge this policy. If you do not agree, do not create an account.
+Purchase data: If you make in-app purchases, Google Play Billing processes the payment. We only receive transaction confirmation tokens and item identifiers needed to deliver virtual items to your account. We do NOT receive or store your payment card details.
 
-Data we collect
-Account data: name, email address and Firebase user ID (UID) from Firebase Authentication (Google Sign-In).
+Device & technical data: Approximate device information required for compatibility, app version, IP address (processed transiently for security and approximate region lookup), Google Advertising ID (for ads, only with consent where required), and crash / security logs.
 
-Game data: username, avatar, coins, spins, score, level, kingdom progress (gems, iron, marches), tournament registrations and results, friends, chat messages, settings (language, sound, music, notifications).
+Data we do NOT collect: We do NOT collect precise GPS location, home address, phone number, payment card details, or account passwords.
 
-Device / technical data: approximate device information needed for the App to work, app version, crash and security logs.
+3. Legal basis and purposes
+(a) Account & gameplay: To create and run your account, save game progress, and deliver virtual items (performance of the service you requested).
+(b) Multiplayer & Global Map: To let you play with friends, join tournaments, and display your castle on the Global Map (performance of the service).
+(c) Security & stability: To keep the App secure, prevent cheating or abuse, and fix bugs (legitimate interest).
+(d) Advertising: To display ads as described in Section 5 (consent where required by law).
+We do not sell your personal data for money. See Section 10 for California / Do Not Sell information about personalized ads.
 
-We do NOT collect: precise GPS location, home address, phone number, payment card details, or passwords. Payments, if any, are processed by Google Play, not by us.
+4. Global Map - Approximate location only (no GPS)
+The Global Map displays your castle at an approximate location, never your exact physical position. We do not request or use GPS permissions. When you open the Global Map, the App queries a secure HTTPS service (via Cloudflare) to derive your approximate country and city from your IP address and places your castle in that general area. Your exact street address or GPS coordinates are never collected, stored, or shared. Other players see only your castle, username, avatar, and approximate city / country. The map tiles are provided by OpenStreetMap via Leaflet / unpkg. OpenStreetMap may receive your IP address and approximate region when loading map tiles, as needed to deliver the map.
 
-Legal basis and purposes
-We process your data only to: (a) create and run your account and save game progress - performance of the game service you requested; (b) let you play with friends, join tournaments and show your castle on the Global Map - performance of the service; (c) keep the App secure, prevent cheating and fix bugs - legitimate interest; (d) show ads as described below - consent where required by law. We do not sell your personal data.
+5. Advertising - Google AdMob and consent (UMP / CMP)
+The App may display advertisements provided by Google AdMob. AdMob may collect device identifiers (such as the Google Advertising ID), approximate location, and ad interaction data to serve and measure ads in accordance with Google's Privacy Policy and Google's Advertising Policy.
 
-Global Map - approximate location only, no GPS
-The Global Map shows your castle at an approximate location, not your exact position. We do not use GPS. When you open the Global Map, the App asks a secure HTTPS service for the approximate country and city derived from your IP address and places your castle in that approximate area. Your exact address, street or GPS coordinates are never collected, stored or shown. Other players see only your castle, username and approximate city / country.
+Where required in the EEA, UK, and Switzerland, we request your consent before showing personalised ads, using Google's User Messaging Platform (UMP), a Google-certified Consent Management Platform (CMP) integrated with the IAB Transparency and Consent Framework (TCF). You can manage or withdraw your ad consent at any time in the App: Settings > Manage Ad Consent, or in your Android device settings (Settings > Google > Ads). If you withdraw consent, you will see non-personalised ads, or no personalised ads, depending on your choice.
 
-Advertising - Google AdMob and consent
-The App shows ads provided by Google AdMob. AdMob may collect device identifiers, approximate location and advertising data to show and measure ads, as described in Google's privacy policy. Where required in the EEA / UK, we ask for your consent before showing personalised ads, and you can change or withdraw consent in the App settings or in your device settings (Google Settings > Ads). We do not control AdMob's data collection. You can manage ad personalisation in your Google account and device settings.
+Before release, AdMob Test Mode is set to OFF in the published app. Test ads are used only during development.
 
-Firebase and data storage - security
-Account and game data are stored in Google Firebase (Firebase Authentication and Firebase Realtime Database) and transferred over HTTPS. Access is restricted by Firebase Security Rules: each player can only read and write their own private data, except for public game data meant to be visible to other players (username, avatar, castle position, public scores). We do not share your email address with other players.
+6. Data storage and security
+Account and game data are stored in Google Firebase (Firebase Authentication and Firebase Realtime Database) and transmitted exclusively over encrypted HTTPS / TLS connections. Database access is restricted by Firebase Security Rules so that each player can only read and write their own private data, while public game data (username, avatar, castle area, public leaderboard scores) is visible to other players. Your email address is never shared with other players. We do NOT use Google Drive API to store your game data. If a Google Drive component appears in the app package, it is not used to collect or store personal data.
 
-Sharing
-We share data only with service providers needed to run the App: Google Firebase (account and game storage) and Google AdMob (ads). We do not share your email with other players or advertisers. We disclose data to authorities only when required by law.
+7. Data sharing with third-party providers
+We share data only with essential infrastructure and service providers required to operate the App:
 
-Data retention
-We keep your account and game data only while your account is active. If you stop using the App without deleting your account, your data remains until you delete it. When you delete your account (Section 9), we delete your data as described there. Backups, if any, are overwritten within a maximum of 30 days. Chat messages in shared rooms may remain visible to other players as gameplay history without your name after deletion, where technically required.
+Google Firebase: For user authentication and cloud game database storage.
+Google Sign-In: For account login (name, email, UID).
+Cloudflare Worker: For secure API routing, server protection, purchase verification, and approximate IP-based region lookup for the Global Map.
+Google Play Billing: For processing optional in-app purchases.
+Google AdMob: For displaying and measuring advertisements, with consent where required.
+OpenStreetMap / Leaflet / unpkg: For Global Map tiles. Map tile requests may include IP address and approximate region.
+IP geolocation service (ip-api, via HTTPS): For approximate country / city lookup from IP address. IP is used only to derive approximate region, and is not stored as precise location.
+We do not share your email address with other players or advertisers. We may disclose information only if strictly required by law or valid legal process.
 
-Delete your account and all your data - in the App
-You can delete your account and all your data at any time, directly in the App, without contacting us: Profile > Privacy > Delete my account and data. You must confirm twice. After the second confirmation the App deletes: (1) your profile in users/email-key - name, coins, spins, score, avatar, role; (2) your My Kingdom data - kingdom_players/UID, kingdom_world_map/UID, kingdom_notifications/UID; (3) your tournament data - your registrations in tn_regs, tn_mine, tn_info, tn_done (tournaments of other players are NOT deleted); (4) your friends data; (5) your Firebase Authentication account; (6) all local data on your device (TinyDB).
+8. Data retention
+We retain your account and game data only while your account remains active. If you stop using the App without deleting your account, your data stays stored so you can resume your progress later. When you delete your account (see Section 9), your active data is erased immediately. We do not keep a separate backup copy of your deleted game data.
 
-Deletion is permanent and cannot be undone. If you create a new account with the same email afterwards, it starts fresh with the default balances (coins 1000, spins 10, name Player) - your old balances do NOT return. If in-app deletion fails for a technical reason, contact us at contact.titanx0@gmail.com and we will delete your account within 30 days.
+9. Delete your account and all data (In-App & Web Request)
+Option A - Instant deletion inside the App: You can permanently delete your account and all associated data at any time directly in the App without contacting us by going to: Profile > Privacy > Delete my account and data and confirming twice. Upon confirmation, the App deletes, in this order - first all game data, last Firebase Authentication:
 
-Your rights
-You have the right to access, correct, export and delete your personal data, to object to or restrict processing, and to withdraw consent for personalised ads at any time. Use the in-App deletion in Section 9, the App settings, or email us at contact.titanx0@gmail.com. We will answer within 30 days. You also have the right to complain to your local data protection authority.
+Your user profile in users/{email-key} (name, coins, spins, score, avatar, role);
+Your kingdom data (kingdom_players/{UID}, kingdom_world_map/{UID}, kingdom_notifications/{UID}, kingdom_publicPlayers/{UID}, kingdom_publicMarches/{UID}, kingdom_battles/{UID}, kingdom_vip/{UID}, kingdom_gems/{UID});
+Your tournament registrations and entries (tn_regs, tn_mine, tn_info, tn_done);
+Your friends list data, and removal of your UID from other players' friends lists;
+Your bonus / usernames / codes entries (bonus/, usernames/, codes/);
+Your chat messages: deleted, or anonymised so they no longer contain your name, UID, or email, if they are part of shared gameplay history;
+All local data stored on your device (TinyDB);
+Last, your Firebase Authentication account.
+Deletion is permanent and irreversible. Creating a new account later with the same email starts from scratch with default balances.
 
-Children
-The App is not directed at children under 13, and is not intended for children under the age required by local law (13 in the US, 16 in parts of the EEA unless parental consent applies). If you are below that age, do not create an account. If we learn that a child below the applicable age has created an account, we will delete it promptly.
+Option B - External deletion request (if you uninstalled the App): If you no longer have the App installed or cannot access in-app deletion, use our public deletion page: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/delete-account.md - send an email to contact.titanx0@gmail.com from your registered email address with the subject "Delete RoyalX Account". We will verify ownership and permanently delete your account and all associated data within 30 days. This same link is declared in Google Play Console as the Account Deletion URL.
 
-International transfers
-Firebase / Google may process data on servers outside your country, under Google's data protection terms and applicable safeguards.
+10. Your privacy rights (GDPR, CCPA & international rights)
+Depending on your location (including the EEA / UK), you have the right to access, correct, export, or delete your personal data, object to or restrict certain processing, and withdraw consent for personalised ads at any time. To exercise any of these rights, use the in-app controls or email contact.titanx0@gmail.com. We respond to all valid requests within 30 days. You also have the right to lodge a complaint with your local data protection authority.
 
-Changes to this policy
-We may update this policy when the App changes. The new version will show a new effective / last-updated date at the top and will be shown in the App (Profile > Privacy). Continued use after an update means you accept the new policy.
+California residents (CCPA / CPRA): We do not sell your personal information for money. Personalised ads via AdMob may be considered "sharing" for cross-context behavioural advertising under California law. To opt out of personalised ads, use Settings > Manage Ad Consent in the App, or Android Settings > Google > Ads > Delete advertising ID / Opt out of Ads Personalisation.
 
-Contact
-For any privacy, deletion or account question, email contact.titanx0@gmail.com.
+11. Chat - Report and Block
+The App includes 1-to-1 chat and Alliance chat. If another player harasses you, sends spam, or breaks the rules, you can in the chat window use Report to report the message, and Block to block that player. Blocked players cannot send you new messages. Reported messages may be reviewed for safety and abuse prevention, and may be kept as anonymised safety evidence for a maximum of 30 days. Do NOT share your password, payment details, home address, or phone number in chat. Never share personal data of children in chat.
 
+12. Children's privacy
+The App is not directed at children under 13 (or under 16 in EEA countries where required by local law without parental consent). We do not knowingly collect personal data from children below the applicable minimum age. If you believe a child has created an account, please contact us at contact.titanx0@gmail.com and we will promptly delete the account and data.
+
+13. International data transfers
+Our service providers (such as Google and Cloudflare) may process data on servers located outside your country of residence. Such transfers are protected by appropriate legal safeguards, including Standard Contractual Clauses (SCCs) and Google's Data Processing Terms.
+
+14. Changes to this policy
+If we change this Privacy Policy, we will update the "Last updated" date above, update the version inside the App and at the public URL, and, for material changes, show a notice in the App. Continued use of the App after a change means you accept the updated policy.
+
+15. Contact
+For any privacy question, deletion request, or rights request, contact: contact.titanx0@gmail.com - TitanX0, RoyalX Legends.
