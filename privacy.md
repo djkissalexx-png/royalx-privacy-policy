@@ -1,12 +1,12 @@
 RoyalX Legends - Privacy Policy
-Effective date: 2 December 2026  |  Last updated: 2 December 2026
+Effective date: 2 December 2026  |  Last updated: 8 December 2026
 Controller / Developer: TitanX0
 App: RoyalX Legends - package com.titanxo.arena
 Contact: contact.titanx0@gmail.com
 Public Privacy URL: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/privacy.md
 Account deletion page: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/delete-account.md
 1. About this policy
-This Privacy Policy explains what data the RoyalX Legends game app (package com.titanxo.arena, the "App") collects, why we collect it, how long we keep it, and how you can delete it. By creating an account and using the App, you acknowledge this Privacy Policy. If you do not agree, please do not create an account or use the App. This same version is shown inside the App (Profile > Privacy Policy) and at the public URL above.
+This Privacy Policy explains what data the RoyalX Legends game app (package com.titanxo.arena, the "App") collects, why we collect it, how long we keep it, and how you can delete it. By creating an account and using the App, you acknowledge this Privacy Policy. If you do not agree, please do not create an account or use the App. The App also provides a Privacy screen.
 
 2. Data we collect
 Account data: Name, email address, and Firebase User ID (UID) obtained via Firebase Authentication (Google Sign-In).
@@ -37,7 +37,7 @@ Where required in the EEA, UK, and Switzerland, we request your consent before s
 Before release, AdMob Test Mode is set to OFF in the published app. Test ads are used only during development.
 
 6. Data storage and security
-Account and game data are stored in Google Firebase (Firebase Authentication and Firebase Realtime Database) and transmitted exclusively over encrypted HTTPS / TLS connections. Database access is restricted by Firebase Security Rules so that each player can only read and write their own private data, while public game data (username, avatar, castle area, public leaderboard scores) is visible to other players. Your email address is never shared with other players. We do NOT use Google Drive API to store your game data. If a Google Drive component appears in the app package, it is not used to collect or store personal data.
+Account and game data are stored in Google Firebase (Firebase Authentication and Firebase Realtime Database) and transmitted exclusively over encrypted HTTPS / TLS connections. Some game data is visible to other players, including usernames, avatars, castle areas and leaderboard scores. The current game database does not reliably enforce access restrictions by player. We do NOT use Google Drive API to store your game data. If a Google Drive component appears in the app package, it is not used to collect or store personal data.
 
 7. Data sharing with third-party providers
 We share data only with essential infrastructure and service providers required to operate the App:
@@ -49,25 +49,15 @@ Google Play Billing: For processing optional in-app purchases.
 Google AdMob: For displaying and measuring advertisements, with consent where required.
 OpenStreetMap / Leaflet / unpkg: For Global Map tiles. Map tile requests may include IP address and approximate region.
 IP geolocation service (ip-api, via HTTPS): For approximate country / city lookup from IP address. IP is used only to derive approximate region, and is not stored as precise location.
-We do not share your email address with other players or advertisers. We may disclose information only if strictly required by law or valid legal process.
+We use your email address for account access and support; it is not intended to be shown to other players. We may disclose information only if strictly required by law or valid legal process.
 
 8. Data retention
-We retain your account and game data only while your account remains active. If you stop using the App without deleting your account, your data stays stored so you can resume your progress later. When you delete your account (see Section 9), your active data is erased immediately. We do not keep a separate backup copy of your deleted game data.
+If you stop using the App without requesting deletion, account and game data may remain stored so you can resume your progress. Legacy shared chat history in the existing chat collection has no stable user ID (UID) or reliable per-message creation time. We cannot safely attribute an individual legacy message by username, and we do not describe this history as anonymized. The existing legacy collection will be retained during migration and removed as a collection no later than 8 June 2027, six months after this transition period began on 8 December 2026. We will not erase it in advance. New chat records must be stored separately from this legacy collection so they are not removed by this one-time purge. As of 8 December 2026, the app/backend migration and scheduled purge are not active; this is the stated retention rule, not proof that automatic deletion is already running. The six-month rule applies only to the unassignable legacy shared-chat collection. See Section 9 for how to request that your account and associated data be deleted.
 
-9. Delete your account and all data (In-App & Web Request)
-Option A - Instant deletion inside the App: You can permanently delete your account and all associated data at any time directly in the App without contacting us by going to: Profile > Privacy > Delete my account and data and confirming twice. Upon confirmation, the App deletes, in this order - first all game data, last Firebase Authentication:
+9. Request deletion of your account and data
+You can request deletion without installing the game. Go to the [RoyalX Legends account deletion page](https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/delete-account.md), or email contact.titanx0@gmail.com with the subject “Delete RoyalX Account”. Send your request from the email address linked to your game account. Include your in-game username so we can locate the right account. Do not send passwords or verification codes. We verify account ownership before processing your request and will let you know when processing is complete. Submitting a request does not instantly delete your account. If we must keep particular data for a legitimate reason, we will explain what we keep and why.
 
-Your user profile in users/{email-key} (name, coins, spins, score, avatar, role);
-Your kingdom data (kingdom_players/{UID}, kingdom_world_map/{UID}, kingdom_notifications/{UID}, kingdom_publicPlayers/{UID}, kingdom_publicMarches/{UID}, kingdom_battles/{UID}, kingdom_vip/{UID}, kingdom_gems/{UID});
-Your tournament registrations and entries (tn_regs, tn_mine, tn_info, tn_done);
-Your friends list data, and removal of your UID from other players' friends lists;
-Your bonus / usernames / codes entries (bonus/, usernames/, codes/);
-Your chat messages: deleted, or anonymised so they no longer contain your name, UID, or email, if they are part of shared gameplay history;
-All local data stored on your device (TinyDB);
-Last, your Firebase Authentication account.
-Deletion is permanent and irreversible. Creating a new account later with the same email starts from scratch with default balances.
-
-Option B - External deletion request (if you uninstalled the App): If you no longer have the App installed or cannot access in-app deletion, use our public deletion page: https://github.com/djkissalexx-png/royalx-privacy-policy/blob/main/delete-account.md - send an email to contact.titanx0@gmail.com from your registered email address with the subject "Delete RoyalX Account". We will verify ownership and permanently delete your account and all associated data within 30 days. This same link is declared in Google Play Console as the Account Deletion URL.
+In versions with the updated Privacy screen, choose Profile > Privacy > Request account deletion for the same request instructions. If your version looks different, use the website or email above. The current Privacy screen starts an email request; it does not complete automatic deletion by itself. We will confirm completion only after the verified deletion process actually finishes.
 
 10. Your privacy rights (GDPR, CCPA & international rights)
 Depending on your location (including the EEA / UK), you have the right to access, correct, export, or delete your personal data, object to or restrict certain processing, and withdraw consent for personalised ads at any time. To exercise any of these rights, use the in-app controls or email contact.titanx0@gmail.com. We respond to all valid requests within 30 days. You also have the right to lodge a complaint with your local data protection authority.
@@ -75,7 +65,7 @@ Depending on your location (including the EEA / UK), you have the right to acces
 California residents (CCPA / CPRA): We do not sell your personal information for money. Personalised ads via AdMob may be considered "sharing" for cross-context behavioural advertising under California law. To opt out of personalised ads, use Settings > Manage Ad Consent in the App, or Android Settings > Google > Ads > Delete advertising ID / Opt out of Ads Personalisation.
 
 11. Chat - Report and Block
-The App includes 1-to-1 chat and Alliance chat. If another player harasses you, sends spam, or breaks the rules, you can in the chat window use Report to report the message, and Block to block that player. Blocked players cannot send you new messages. Reported messages may be reviewed for safety and abuse prevention, and may be kept as anonymised safety evidence for a maximum of 30 days. Do NOT share your password, payment details, home address, or phone number in chat. Never share personal data of children in chat.
+The App includes 1-to-1 chat and Alliance chat. If another player harasses you, sends spam, or breaks the rules, you can in the chat window use Report to report the message, and Block to block that player. Blocked players cannot send you new messages. Reports may be reviewed for safety and abuse prevention. See Section 9 for how we handle account deletion requests. Do NOT share your password, payment details, home address, or phone number in chat. Never share personal data of children in chat.
 
 12. Children's privacy
 The App is not directed at children under 13 (or under 16 in EEA countries where required by local law without parental consent). We do not knowingly collect personal data from children below the applicable minimum age. If you believe a child has created an account, please contact us at contact.titanx0@gmail.com and we will promptly delete the account and data.
