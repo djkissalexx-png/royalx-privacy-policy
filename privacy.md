@@ -35,7 +35,7 @@ We do not sell your personal data for money. See Section 10 for California / Do 
 
 ## 4. Global Map — Approximate location only (no GPS)
 
-The Global Map displays your castle at an approximate location, never your exact physical position. We do not request or use GPS permissions. When you open the Global Map, the App queries an IP geolocation service (ip-api.com) to derive your approximate country and city from your IP address and places your castle in that general area. Your exact street address or GPS coordinates are never collected, stored, or shared. Other players see only your castle, username, avatar, and approximate city / country. The map tiles are provided by OpenStreetMap via Leaflet / unpkg. OpenStreetMap may receive your IP address and approximate region when loading map tiles, as needed to deliver the map.
+The Global Map displays your castle at an approximate location, never your exact physical position. We do not request or use GPS permissions. When you open the Global Map, the App asks our own secure server (Cloudflare Workers) to derive your approximate country and city from your IP address, and places your castle in that general area. Your exact street address or GPS coordinates are never collected, stored, or shared. Other players see only your castle, username, avatar, and approximate city / country. The map tiles are provided by OpenStreetMap via Leaflet / unpkg. OpenStreetMap may receive your IP address and approximate region when loading map tiles, as needed to deliver the map.
 
 ## 5. Advertising — Google AdMob and consent (UMP / CMP)
 
@@ -55,11 +55,10 @@ We share data only with essential infrastructure and service providers required 
 
 - **Google Firebase:** For user authentication and cloud game database storage.
 - **Google Sign-In:** For account login (name, email, UID).
-- **Cloudflare Worker:** For secure API routing, server protection, purchase verification, and account deletion.
+- **Cloudflare Worker:** For secure API routing, server protection, purchase verification, account deletion, and approximate location lookup (country/city level) from your IP address.
 - **Google Play Billing:** For processing optional in-app purchases.
 - **Google AdMob:** For displaying and measuring advertisements, with consent where required.
 - **OpenStreetMap / Leaflet / unpkg:** For Global Map tiles. Map tile requests may include IP address and approximate region.
-- **IP geolocation service (ip-api):** For approximate country / city lookup from IP address. IP is used only to derive approximate region, and is not stored as precise location.
 
 We use your email address for account access and support; it is not intended to be shown to other players. We may disclose information only if strictly required by law or valid legal process.
 
