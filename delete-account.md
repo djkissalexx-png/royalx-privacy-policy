@@ -2,19 +2,20 @@
 
 You can delete your RoyalX Legends account and associated data in two ways:
 
-1. **In the App** — Profile > Privacy > Delete my account and data. After you confirm, the system verifies the logged-in Firebase UID before deleting anything, deletes your account data first, and deletes your Firebase Authentication account last. This automatic backend is not yet active: as of 8 December 2026 the app/backend migration that makes automatic deletion live is not active. Until it is active, the in-app button starts an email request instead (see step 2), and we process it as a web request.
-2. **Without the App** — Email [contact.titanx0@gmail.com](mailto:contact.titanx0@gmail.com?subject=Delete%20RoyalX%20Account) from the address linked to your game account, with the subject **Delete RoyalX Account**. Include your in-game username and say that you want your RoyalX Legends account and associated data deleted. Do not send passwords or verification codes. We verify ownership before processing and complete deletion within 30 days after verification.
+1. **In the App** — Profile > Privacy > Delete my account and data. After you confirm, our secure server verifies your logged-in Firebase account, deletes your account data, and deletes your Firebase Authentication account last. The deletion normally completes within seconds. If a step cannot finish immediately, our server retries it automatically until it is completed.
+2. **Without the App** — Email contact.titanx0@gmail.com from the address linked to your game account, with the subject **Delete RoyalX Account**. Include your in-game username and say that you want your RoyalX Legends account and associated data deleted. Do not send passwords or verification codes. We verify ownership before processing and complete deletion within 30 days after verification.
 
-Submitting a request does not instantly delete your account. We confirm completion only after the verified deletion actually finishes.
+Submitting an email request does not instantly delete your account. We confirm completion only after the verified deletion has finished.
 
 ## What gets deleted
 
-Your account and associated data are deleted, with the Firebase Authentication account deleted last. Shared or common data belonging to other players is not deleted: shared records (for example battle history and shared lists) are handled so other players’ data is preserved, and your battle-history name may be replaced with “Deleted player” with your UID removed.
+Your profile and game data (name, coins, spins, score, avatar, role), your kingdom data, your tournament registrations and entries, your friends data and your entries in other players' friends lists, your bonus, username and code entries, your block lists, your chat moderation entries, and your history entries. Your Firebase Authentication account is deleted last. Deletion is permanent and cannot be undone.
 
 ## What we keep, and why
 
-We keep particular data only for a legitimate reason — for example safe migration that avoids deleting other players’ data — and we explain what we keep and why. To process and prove your deletion request we also keep a minimal deletion-request record only: an irreversible hash of your UID (not the raw UID, username, or email), the request date, and its status (pending / completed). This record is kept for a maximum of 90 days after the request is marked completed and is then deleted. It is never used for advertising and is never shown to other players.
+- **Chat messages (anonymised).** Messages you posted in the shared chat remain, but your name is replaced with "Deleted Account", so they no longer show your name, username, email or UID. Messages are matched using your current in-game name and your email name. A message posted under a previous name may not be matched; if you want such a message removed, email us.
+- **Battle history (anonymised).** Your opponents keep their battle history. You appear in it as "Deleted player", and your UID and name are removed.
+- **Purchase records.** To prevent the same Google Play purchase from being redeemed twice, we keep a record for each processed purchase: a random purchase token, the item identifier, a timestamp and the account identifier (UID). This is used only for fraud prevention.
+- **Deletion request record.** To process and prove your deletion request, we keep a minimal record: an irreversible hash of your UID (not the raw UID, username or email), the request date and its status. It is never used for advertising and never shown to other players.
 
-## Legacy shared chat history
-
-Legacy shared chat history in the existing chat collection has no stable user ID (UID) or reliable per-message creation time. We cannot safely attribute an individual legacy message by username, and we do not describe this history as anonymized. The existing legacy collection is deleted in full, without retaining it and without any retention exception for it. New chat records must be stored separately from this legacy collection so they are not removed by this one-time deletion. The legitimate-retention exception applies only to safely attributable data during migration to avoid deleting other players' data; it does not apply to this legacy history.
+We do not keep a separate backup copy of your deleted game data.
